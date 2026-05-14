@@ -1,0 +1,4 @@
+data/ipl_matches.csv
+__pycache__/
+*.pyc
+.env
